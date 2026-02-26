@@ -1,0 +1,5 @@
+{
+  "name": "Ramadan Companion 2026",
+  "description": "A mobile-optimized Ramadan timetable and countdown app for 2026.",
+  "requestFramePermissions": ["geolocation"]
+}
